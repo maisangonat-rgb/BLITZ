@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace YOURSITE with your full address (e.g. yourname.github.io) after you publish -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://YOURSITE/</loc></url>
+<url><loc>https://YOURSITE/about.html</loc></url>
+<url><loc>https://YOURSITE/learn.html</loc></url>
+<url><loc>https://YOURSITE/guide-ai-data-work.html</loc></url>
+<url><loc>https://YOURSITE/guide-remote-cv.html</loc></url>
+<url><loc>https://YOURSITE/scam-guide.html</loc></url>
+<url><loc>https://YOURSITE/privacy.html</loc></url>
+<url><loc>https://YOURSITE/terms.html</loc></url>
+</urlset>

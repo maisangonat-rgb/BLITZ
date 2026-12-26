@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace with your full site address after you publish:
+Sitemap: https://YOURSITE/sitemap.xml
